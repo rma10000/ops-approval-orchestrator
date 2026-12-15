@@ -19,7 +19,7 @@ This tool turns multi-agent operations into a controlled, step-by-step workflow:
 
 #### After ####
 - Blocked Risk Run: A restock request for 27-inch Monitors (53.3% sell-through, flagged OVERBOUGHT) or an order over £1,000 triggers a low Supervisor risk score (< 5/10). Even if a reviewer approves it at the terminal prompt, deterministic Python guardrails override the decision, block the SQLite write, and log the rejection
-• Approved Restock Run: A valid restock for USB-C Docks (116.7% sell-through, CRITICAL LOW) from an approved vendor under £1,000 generates po_YYYYMMDD_HHMMSS.pdf, pauses for sign-off, increments SQLite inventory upon approval, and flips the item to HEALTHY in weekly_department_report.xlsx
+- Approved Restock Run: A valid restock for USB-C Docks (116.7% sell-through, CRITICAL LOW) from an approved vendor under £1,000 generates po_YYYYMMDD_HHMMSS.pdf, pauses for sign-off, increments SQLite inventory upon approval, and flips the item to HEALTHY in weekly_department_report.xlsx
 
 ## System Design
 ![System Design](docs/opsapprovalsystemdesign.svg)
