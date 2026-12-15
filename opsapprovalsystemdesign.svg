@@ -1,0 +1,122 @@
+<svg class="light" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 685.03 1110.64" width="685.03" height="1110.64" id="m80540f__root" data-diagram-type="flowchart">
+  <style data-mercat-style="universal">.mercat text{font-family:'Google Sans',Roboto,Arial,sans-serif;fill:var(--m-text);dominant-baseline:central}.mercat .m-node .m-shape{fill:var(--m-node-fill);stroke:var(--m-node-stroke);stroke-width:1.5px}.mercat .m-edge .m-path{fill:none;stroke:var(--m-line);stroke-width:1.5px}.mercat .m-edge-label .m-pill-bg,.mercat .m-edge-label .m-shape{fill:var(--m-pill-bg);stroke:var(--m-pill-border);stroke-width:1px}.mercat .m-edge-label .m-label{fill:var(--m-text-sec)}.mercat .t-label{font-size:13px;font-weight:500}.mercat .t-edge{font-size:11px;font-weight:400}</style>
+  <style data-mercat-style="theme-light">#m80540f__root{--m-text:#1f1f1f;--m-text-sec:#797979;--m-line:#545454;--m-node-fill:#f8f9fa;--m-node-stroke:#747775;--m-pill-bg:#fbfbfb;--m-pill-border:#d7d7d7}</style>
+  <style data-mercat-style="theme-dark">#m80540f__root.dark{--m-text:#e3e3e3;--m-text-sec:#959595;--m-line:#bfbfbf;--m-node-fill:#2d2e30;--m-node-stroke:#8e918f;--m-pill-bg:#232323;--m-pill-border:#424242}</style>
+  <g class="mercat mercat-flowchart" transform="translate(-19.94, -35)">
+    <defs>
+      <marker id="m80540f__mk-arrow" refX="9.45" refY="3.4" markerWidth="10.8" markerHeight="6.8" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+        <path d="M 0 0 L 10.8 3.4 L 0 6.8 Z" class="m-marker" fill="var(--m-line)" stroke="none"/>
+      </marker>
+    </defs>
+    <g class="m-node m-edge" id="m80540f__edge__A__B__0" data-role="connector">
+      <path d="M 322.89 86.9 L 322.89 145.55" class="m-path" marker-end="url(#m80540f__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m80540f__edge__B__C__0" data-role="connector">
+      <path d="M 293.44 200.7 L 293.44 276.34" class="m-path" marker-end="url(#m80540f__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m80540f__edge__B__D__0" data-role="connector">
+      <path d="M 352.35 200.7 L 352.35 230.7 Q 352.35 236.7, 358.35 236.7 L 452.44 236.7 Q 458.44 236.7, 458.44 242.7 L 458.44 259.35" class="m-path" marker-end="url(#m80540f__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m80540f__edge__D__E__0" data-role="connector">
+      <path d="M 364.34 312.59 L 354.34 312.59 Q 348.34 312.59, 348.34 318.59 L 348.34 394.48 Q 348.34 400.48, 342.34 400.48 L 272.59 400.48 Q 266.59 400.48, 266.59 406.48 L 266.59 483.13" class="m-path" marker-end="url(#m80540f__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m80540f__edge__D__F__0" data-role="connector">
+      <path d="M 458.44 364.48 L 458.44 483.13" class="m-path" marker-end="url(#m80540f__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m80540f__edge__D__G__0" data-role="connector">
+      <path d="M 552.54 312.59 L 624.39 312.59 Q 630.39 312.59, 630.39 318.59 L 630.39 491.58" class="m-path" marker-end="url(#m80540f__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m80540f__edge__E__H__0" data-role="connector">
+      <path d="M 244.09 538.28 L 244.09 605.38" class="m-path" marker-end="url(#m80540f__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m80540f__edge__E__I__0" data-role="connector">
+      <path d="M 338.51 538.28 L 338.51 596.93" class="m-path" marker-end="url(#m80540f__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m80540f__edge__I__J__0" data-role="connector">
+      <path d="M 387.93 652.08 L 387.93 710.73" class="m-path" marker-end="url(#m80540f__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m80540f__edge__J__K__0" data-role="connector">
+      <path d="M 387.93 765.88 L 387.93 824.53" class="m-path" marker-end="url(#m80540f__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m80540f__edge__K__L__0" data-role="connector">
+      <path d="M 270.66 883.36 L 260.66 883.36 Q 254.66 883.36, 254.66 889.36 L 254.66 970.84 Q 254.66 976.84, 260.66 976.84 L 264.66 976.84 Q 270.66 976.84, 270.66 982.84 L 270.66 1075.94" class="m-path" marker-end="url(#m80540f__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m80540f__edge__K__M__0" data-role="connector">
+      <path d="M 505.2 883.36 L 515.2 883.36 Q 521.2 883.36, 521.2 889.36 L 521.2 970.84 Q 521.2 976.84, 515.2 976.84 L 511.2 976.84 Q 505.2 976.84, 505.2 982.84 L 505.2 1059.49" class="m-path" marker-end="url(#m80540f__mk-arrow)"/>
+    </g>
+    <g class="m-node m-node--stadium" id="m80540f__node__A" data-role="vertex">
+      <rect x="258.7" y="50" width="128.4" height="36.9" rx="18.45" ry="18.45" class="m-shape"/>
+      <text x="322.89" y="68.45" class="m-label t-label" text-anchor="middle">Incoming Ticket</text>
+    </g>
+    <g class="m-node m-node--rect" id="m80540f__node__B" data-role="vertex">
+      <rect x="222.52" y="146.9" width="200.74" height="53.8" class="m-shape"/>
+      <text x="322.89" y="173.8" class="m-label t-label" text-anchor="middle"><tspan x="322.89" dy="-8.45px">1. Record &amp; Check Stock</tspan><tspan x="322.89" dy="16.9px">sync_memory_and_metrics</tspan></text>
+    </g>
+    <g class="m-node m-node--cylinder" id="m80540f__node__C" data-role="vertex">
+      <path d="M 74.47 288.16 L 74.47 337.02 A 112.88 10.47 0 0 0 300.23 337.02 L 300.23 288.16 Z" class="m-shape"/>
+      <ellipse cx="187.35" cy="288.16" rx="112.88" ry="10.47" class="m-shape"/>
+      <text x="187.35" y="323.06" class="m-label t-label" text-anchor="middle"><tspan x="187.35" dy="-8.45px">ops_audit.db &amp;</tspan><tspan x="187.35" dy="16.9px">weekly_department_report.xlsx</tspan></text>
+    </g>
+    <g class="m-node m-node--diamond" id="m80540f__node__D" data-role="vertex">
+      <polygon points="458.44,260.7 552.54,312.59 458.44,364.48 364.34,312.59" class="m-shape"/>
+      <text x="458.44" y="312.59" class="m-label t-label" text-anchor="middle"><tspan x="458.44" dy="-8.45px">2. Sort Ticket</tspan><tspan x="458.44" dy="16.9px">route_request</tspan></text>
+    </g>
+    <g class="m-node m-node--rect" id="m80540f__node__E" data-role="vertex">
+      <rect x="187.09" y="484.48" width="159" height="53.8" class="m-shape"/>
+      <text x="266.59" y="511.38" class="m-label t-label" text-anchor="middle"><tspan x="266.59" dy="-8.45px">3. Draft Order &amp; PDF</tspan><tspan x="266.59" dy="16.9px">draft_stock_order</tspan></text>
+    </g>
+    <g class="m-node m-node--rect" id="m80540f__node__F" data-role="vertex">
+      <rect x="386.08" y="484.48" width="144.71" height="53.8" class="m-shape"/>
+      <text x="458.44" y="511.38" class="m-label t-label" text-anchor="middle"><tspan x="458.44" dy="-8.45px">6. Sales Forecast</tspan><tspan x="458.44" dy="16.9px">generate_forecast</tspan></text>
+    </g>
+    <g class="m-node m-node--stadium" id="m80540f__node__G" data-role="vertex">
+      <rect x="570.8" y="492.93" width="119.18" height="36.9" rx="18.45" ry="18.45" class="m-shape"/>
+      <text x="630.39" y="511.38" class="m-label t-label" text-anchor="middle">Support Reply</text>
+    </g>
+    <g class="m-node m-node--rect" id="m80540f__node__H" data-role="vertex">
+      <rect x="34.94" y="606.73" width="220.59" height="36.9" class="m-shape"/>
+      <text x="145.24" y="625.18" class="m-label t-label" text-anchor="middle">po_YYYYMMDD_HHMMSS.pdf</text>
+    </g>
+    <g class="m-node m-node--rect" id="m80540f__node__I" data-role="vertex">
+      <rect x="295.54" y="598.28" width="184.79" height="53.8" class="m-shape"/>
+      <text x="387.93" y="625.18" class="m-label t-label" text-anchor="middle"><tspan x="387.93" dy="-8.45px">4. Check Company Rules</tspan><tspan x="387.93" dy="16.9px">evaluate_order_risk</tspan></text>
+    </g>
+    <g class="m-node m-node--rect" id="m80540f__node__J" data-role="vertex">
+      <rect x="294.24" y="712.08" width="187.39" height="53.8" class="m-shape"/>
+      <text x="387.93" y="738.98" class="m-label t-label" text-anchor="middle"><tspan x="387.93" dy="-8.45px">5. Human Sign-Off Pause</tspan><tspan x="387.93" dy="16.9px">await_human_signoff</tspan></text>
+    </g>
+    <g class="m-node m-node--diamond" id="m80540f__node__K" data-role="vertex">
+      <polygon points="387.93,825.88 505.2,883.36 387.93,940.84 270.66,883.36" class="m-shape"/>
+      <text x="387.93" y="883.36" class="m-label t-label" text-anchor="middle"><tspan x="387.93" dy="-8.45px">Hard Python Check</tspan><tspan x="387.93" dy="16.9px">finalize_decision</tspan></text>
+    </g>
+    <g class="m-node m-node--stadium" id="m80540f__node__L" data-role="vertex">
+      <rect x="221.31" y="1077.29" width="141.88" height="36.9" rx="18.45" ry="18.45" class="m-shape"/>
+      <text x="292.25" y="1095.74" class="m-label t-label" text-anchor="middle">Blocked &amp; Logged</text>
+    </g>
+    <g class="m-node m-node--cylinder" id="m80540f__node__M" data-role="vertex">
+      <path d="M 403.19 1071.31 L 403.19 1120.17 A 80.42 10.47 0 0 0 564.03 1120.17 L 564.03 1071.31 Z" class="m-shape"/>
+      <ellipse cx="483.61" cy="1071.31" rx="80.42" ry="10.47" class="m-shape"/>
+      <text x="483.61" y="1106.21" class="m-label t-label" text-anchor="middle"><tspan x="483.61" dy="-8.45px">Update SQLite Stock</tspan><tspan x="483.61" dy="16.9px">&amp; Refresh Excel</tspan></text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="310.42" y="345.38" width="39.84" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="330.34" y="356.53" class="m-label t-edge" text-anchor="middle">stock</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="430.88" y="413.33" width="55.13" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="458.44" y="424.48" class="m-label t-edge" text-anchor="middle">planning</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="604.53" y="391.61" width="51.71" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="630.39" y="402.76" class="m-label t-edge" text-anchor="middle">support</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="186.81" y="1015.92" width="167.69" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="270.66" y="1027.07" class="m-label t-edge" text-anchor="middle">Score &lt; 5/10 or Human Reject</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="414.79" y="1007.69" width="180.83" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="505.2" y="1018.84" class="m-label t-edge" text-anchor="middle">Score &gt;= 5/10 &amp; Human Approve</text>
+    </g>
+  </g>
+</svg>
