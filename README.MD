@@ -1,5 +1,7 @@
 ## Ops-approval-orchestrator
 
+[![Guardrail & KPI Tests](https://github.com/rma10000/ops-approval-orchestrator/actions/workflows/test.yaml/badge.svg)](https://github.com/rma10000/ops-approval-orchestrator/actions/workflows/test.yaml)
+
 A local multi-agent operations tool that routes support tickets, blocks over-budget or overbought purchase orders, generates PDF purchase orders, and pauses for human approval before updating live SQLite inventory (£0 runtime cost)
 
 ### Why I Built This 
