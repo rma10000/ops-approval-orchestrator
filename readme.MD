@@ -7,18 +7,18 @@ A local multi-agent operations tool that routes support tickets, blocks over-bud
 Giving an AI agent direct write access to procurement budgets and warehouse stock is a fast way to lose money. Standard agent workflows routinely hallucinate stock math, approve unvetted suppliers, or bypass company spend limits
 
 This tool turns multi-agent operations into a controlled, step-by-step workflow:
-• Hard Python guardrails over LLM autonomy: Separates LLM risk scoring (evaluate_order_risk) from deterministic Python checks (finalize_decision). Any purchase order scored under 5/10 (exceeding the £1,000 cap, using an unapproved vendor, or flagged OVERBOUGHT) is automatically blocked even if a human reviewer types y
-• Zero-token BI arithmetic: Calculates sell-through percentages (Actual / Projected) and weeks of cover in pandas before the LLM sees the data, eliminating arithmetic errors and keeping token usage minimal
-• Audit and compliance ready: In FCA-regulated FinTech and enterprise teams, automated financial approvals cannot happen without a paper trail. Every run logs state transitions to ops_audit.db, saves LangGraph checkpoints (checkpoints.db), generates timestamped PDF purchase orders (po_YYYYMMDD_HHMMSS.pdf), and exports a multi-tab Excel report (weekly_department_report.xlsx)
+* Hard Python guardrails over LLM autonomy: Separates LLM risk scoring (evaluate_order_risk) from deterministic Python checks (finalize_decision). Any purchase order scored under 5/10 (exceeding the £1,000 cap, using an unapproved vendor, or flagged OVERBOUGHT) is automatically blocked even if a human reviewer types y
+* Zero-token BI arithmetic: Calculates sell-through percentages (Actual / Projected) and weeks of cover in pandas before the LLM sees the data, eliminating arithmetic errors and keeping token usage minimal
+* Audit and compliance ready: In FCA-regulated FinTech and enterprise teams, automated financial approvals cannot happen without a paper trail. Every run logs state transitions to ops_audit.db, saves LangGraph checkpoints (checkpoints.db), generates timestamped PDF purchase orders (po_YYYYMMDD_HHMMSS.pdf), and exports a multi-tab Excel report (weekly_department_report.xlsx)
 
 
 ### Before and After (What it Solves)
 
-**• Before:** 
-An agent receives an urgent restock request for 27-inch Monitors or an unapproved supplier order over £1,000, miscalculates sell-through rates in prompt text, and writes bad stock updates straight to the database
+#### Before #### 
+- An agent receives an urgent restock request for 27-inch Monitors or an unapproved supplier order over £1,000, miscalculates sell-through rates in prompt text, and writes bad stock updates straight to the database
 
-**• After:**
-• Blocked Risk Run: A restock request for 27-inch Monitors (53.3% sell-through, flagged OVERBOUGHT) or an order over £1,000 triggers a low Supervisor risk score (< 5/10). Even if a reviewer approves it at the terminal prompt, deterministic Python guardrails override the decision, block the SQLite write, and log the rejection
+#### After ####
+- Blocked Risk Run: A restock request for 27-inch Monitors (53.3% sell-through, flagged OVERBOUGHT) or an order over £1,000 triggers a low Supervisor risk score (< 5/10). Even if a reviewer approves it at the terminal prompt, deterministic Python guardrails override the decision, block the SQLite write, and log the rejection
 • Approved Restock Run: A valid restock for USB-C Docks (116.7% sell-through, CRITICAL LOW) from an approved vendor under £1,000 generates po_YYYYMMDD_HHMMSS.pdf, pauses for sign-off, increments SQLite inventory upon approval, and flips the item to HEALTHY in weekly_department_report.xlsx
 
 ## System Design
